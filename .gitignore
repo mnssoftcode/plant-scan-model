@@ -1,0 +1,6 @@
+dataset/
+PlantVillage/
+venv/
+*.pyc
+__pycache__/
+*.log
